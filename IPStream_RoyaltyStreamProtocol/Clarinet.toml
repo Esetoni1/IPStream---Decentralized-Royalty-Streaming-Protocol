@@ -1,0 +1,19 @@
+[project]
+name = 'IPStream_RoyaltyStreamProtocol'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.IPStream_RoyaltyStreamProtocol]
+path = 'contracts/IPStream_RoyaltyStreamProtocol.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
