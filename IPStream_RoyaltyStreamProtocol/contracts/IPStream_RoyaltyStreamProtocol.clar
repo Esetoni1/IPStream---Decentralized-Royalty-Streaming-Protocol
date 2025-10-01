@@ -41,7 +41,6 @@
     total-claimed: uint
   }
 )
-
 ;; Revenue Streams - continuous payment streams
 (define-map revenue-streams
   { stream-id: uint }
