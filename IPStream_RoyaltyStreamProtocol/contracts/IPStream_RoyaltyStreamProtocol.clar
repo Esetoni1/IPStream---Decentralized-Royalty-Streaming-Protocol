@@ -62,7 +62,6 @@
   { content-id: uint, beneficiary: principal }
   { amount: uint }
 )
-
 ;; Content Beneficiaries List
 (define-map content-beneficiaries-count
   { content-id: uint }
