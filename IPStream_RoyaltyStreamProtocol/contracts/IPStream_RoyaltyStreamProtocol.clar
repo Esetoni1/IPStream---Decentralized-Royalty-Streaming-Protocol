@@ -315,7 +315,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate Content
 (define-public (deactivate-content (content-id uint))
   (let
