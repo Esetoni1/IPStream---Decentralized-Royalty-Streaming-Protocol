@@ -220,7 +220,6 @@
     (ok stream-id)
   )
 )
-
 ;; Distribute Stream Revenue
 (define-public (distribute-stream-revenue (stream-id uint))
   (let
