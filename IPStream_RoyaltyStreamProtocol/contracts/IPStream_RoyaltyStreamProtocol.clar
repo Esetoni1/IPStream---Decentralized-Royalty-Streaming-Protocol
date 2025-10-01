@@ -33,7 +33,6 @@
     created-at: uint
   }
 )
-
 ;; Royalty Splits - defines revenue sharing
 (define-map royalty-splits
   { content-id: uint, beneficiary: principal }
