@@ -291,7 +291,6 @@
     (ok to-claim)
   )
 )
-
 ;; Withdraw Platform Fees (owner only)
 (define-public (withdraw-platform-fees (amount uint))
   (let
