@@ -154,7 +154,6 @@
     (ok true)
   )
 )
-
 ;; Add Royalty Split
 (define-public (add-royalty-split (content-id uint) (beneficiary principal) (percentage uint))
   (let
