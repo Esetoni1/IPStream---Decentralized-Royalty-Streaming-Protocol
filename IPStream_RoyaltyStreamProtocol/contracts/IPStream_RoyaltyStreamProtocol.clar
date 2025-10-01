@@ -129,7 +129,6 @@
     (ok (var-set contract-timestamp new-timestamp))
   )
 )
-
 ;; Register IP Content
 (define-public (register-content (content-id uint) (title (string-ascii 100)) (content-hash (string-ascii 64)))
   (let
