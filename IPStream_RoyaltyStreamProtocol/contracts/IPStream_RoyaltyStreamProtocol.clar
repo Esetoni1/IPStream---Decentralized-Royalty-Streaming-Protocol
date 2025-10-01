@@ -180,7 +180,6 @@
     (ok true)
   )
 )
-
 ;; Create Revenue Stream
 (define-public (create-stream 
   (content-id uint) 
