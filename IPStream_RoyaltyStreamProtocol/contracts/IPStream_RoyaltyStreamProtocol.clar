@@ -265,7 +265,6 @@
     )
   )
 )
-
 ;; Claim Royalties
 (define-public (claim-royalties (content-id uint))
   (let
