@@ -121,7 +121,6 @@
 )
 
 ;; Public functions
-
 ;; Update contract timestamp (used instead of block height)
 (define-public (update-timestamp (new-timestamp uint))
   (begin
